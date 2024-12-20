@@ -13,5 +13,5 @@ Use the "Sync fork" tool to bring updates from composer/satis:main into uchicago
 The original repo composer/satis:main may not have all the security updates we would like. For that reason we have additional branches and releases.
 
 - ws-dev: Before making security updates, pull in updates from composer/satis:main. Commit security updates.
-- ws-main: This is our main branch. Merge in updates here from ws-dev with a pull request.
+- ws-main: This is our main branch. Merge in updates here from ws-dev with a pull request. By setting ws-main as the default branch, Dependabot in this repo will refer to it for alerts.
 - Create tags from ws-main with the naming convention 'ws-yyyymmdd'. And make a release. Use the tag name for our package app's composer.json.
