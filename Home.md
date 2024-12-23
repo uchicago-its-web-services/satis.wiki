@@ -17,6 +17,6 @@ The original repo composer/satis:main may not have all the security updates we w
 - Create tags from ws-main with the naming convention 'yyyymmdd'. And make a release. Use the tag name for our package app's composer.json: 
 ```
 "require": {
-        "composer/satis": "dev-main"
+        "composer/satis": "20241220"
 }
 ```
